@@ -1,8 +1,5 @@
 # 🛍️ Proyecto 4 - Segmentación de Clientes
 
-**Autor:** Iván
-**Proyecto:** Agrupación de clientes con K-Means (Clustering)
-
 ## 📋 ¿Qué hace este proyecto?
 
 Agrupa a los clientes de una tienda en 3 tipos según cuánto gastan y cuántas veces vienen al mes. Como lo que hace Amazon o Zara para saber a quién darle ofertas VIP.
@@ -40,3 +37,5 @@ Un cliente que gasta **500€ y viene 9 veces**...
 ## ✅ Conclusión
 
 Con este gráfico una tienda sabe a quién tiene que cuidar más: a los VIP. A los normales les puede mandar ofertas para que vengan más.
+---
+Autor: Iván Martín - Científico de Datos
