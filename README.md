@@ -37,5 +37,8 @@ Un cliente que gasta **500€ y viene 9 veces**...
 ## ✅ Conclusión
 
 Con este gráfico una tienda sabe a quién tiene que cuidar más: a los VIP. A los normales les puede mandar ofertas para que vengan más.
+
+<img width="935" height="605" alt="proyecto4_segmentacion_animado" src="https://github.com/user-attachments/assets/25d1d0bc-2a99-450a-aced-52c7c4100fbd" />
+
 ---
 Autor: Iván Martín - Científico de Datos
